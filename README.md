@@ -2,6 +2,8 @@
 
 A robust, interactive Logic Circuit Simulator built with Python and PyQt6. This application allows users to build, simulate, and analyze digital logic circuits using a drag-and-drop interface.
 
+![Logic Circuit Simulator Screenshot](images/screenshot.png)
+
 ## Features
 
 *   **Interactive Canvas:** Drag and drop components (Switch, AND, OR, NOT, Output) and connect them with wires.
